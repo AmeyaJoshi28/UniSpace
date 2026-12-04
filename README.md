@@ -88,7 +88,7 @@ The binary is `build/unispace`. Run it from anywhere; it locates the project by 
 `CMakeLists.txt` above the executable and refuses to run otherwise.
 
 ## Usage examples
-
+Use build/ before each command
 ```
 unispace create ameya
 unispace create rahul
