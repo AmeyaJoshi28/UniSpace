@@ -81,6 +81,7 @@ Fixed extra safety caps for every child: 10 MB maximum file size, 64 open files,
 ##  How to run?
 
 mkdir -p build 
+
 g++ -std=c++17 -O2 -Wall -Wextra -Iinclude src/*.cpp -o build/unispace
 
 The binary is `build/unispace`. Run it from anywhere; it locates the project by finding
